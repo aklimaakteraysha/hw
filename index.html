@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment prosses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="mobile-container">
+
+        <!-- Login Section -->
+        <div id="loginScreen" class="login-wrapper">
+            <div class="logo-circle">✓</div>
+
+            <div class="card">
+                <div class="input-group">
+                    <label>Mobile Number</label>
+                    <input id="mobileNumber" type="text" placeholder="Enter your number (11 digits)">
+                </div>
+                <div class="input-group">
+                    <label>4 Digit Pin</label>
+                    <input id="pin" type="password" placeholder="Enter 4 Digit Pin (1234)">
+                </div>
+
+                <button id="loginBtn" class="primary-btn">Login</button>
+
+                <!-- Error Box Below Button -->
+                <div id="errorLogin" class="error-box" hidden>rong info</div>
+            </div>
+        </div>
+
+        <!-- Dashboard Section -->
+        <div id="dashboardScreen" hidden>
+            
+            <!-- Header -->
+            <div class="header">
+                <div class="balance-box">
+                    <span class="logo-small">✓</span>
+                    <div>
+                        <h2>$<span id="currentBalance">45000</span></h2>
+                        <p>Available Balance</p>
+                    </div>
+                </div>
+                <button id="logoutBtn" class="logout-btn">Log Out</button>
+            </div>
+
+            <!-- Welcome & Menu -->
+            <div class="welcome-section">
+                <h1>🔥 Welcome to Payooo!</h1>
+                <p class="subtitle">Enjoy easy and convenient financial services with us.</p>
+
+                <div class="grid-menu">
+                    <div id="addMoneyOption" class="menu-item active-tab">
+                        <span>💰</span>
+                        <p>Add Money</p>
+                    </div>
+                    <div id="cashoutOption" class="menu-item">
+                        <span>💸</span>
+                        <p>Cashout</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Money Section -->
+            <div id="addMoneySection" class="form-section">
+                <h3>Add Money</h3>
+                <div class="card">
+                    <div class="input-group">
+                        <label>Amount to Add</label>
+                        <input id="addAmount" type="number" placeholder="Enter amount to add">
+                    </div>
+                    <div class="input-group">
+                        <label>Pin Number</label>
+                        <input id="addPin" type="password" placeholder="Enter 4 digit pin number">
+                    </div>
+
+                    <button id="addMoneyBtn" class="primary-btn">Add Money</button>
+
+                    <!-- Error Box Below Button -->
+                    <div id="errorAddMoney" class="error-box" hidden>rong info</div>
+                </div>
+            </div>
+
+            <!-- Cash Out Section -->
+            <div id="cashoutSection" class="form-section" hidden>
+                <h3>Cash Out</h3>
+                <div class="card">
+                    <div class="input-group">
+                        <label>Agent Number</label>
+                        <input id="agentNumber" type="text" placeholder="Enter 11 digit number">
+                    </div>
+                    <div class="input-group">
+                        <label>Amount</label>
+                        <input id="cashoutAmount" type="number" placeholder="Enter amount to withdraw">
+                    </div>
+                    <div class="input-group">
+                        <label>Pin Number</label>
+                        <input id="cashoutPin" type="password" placeholder="Enter 4 digit pin number">
+                    </div>
+
+                    <button id="cashoutBtn" class="primary-btn">Withdraw Money</button>
+
+                    <!-- Error Box Below Button -->
+                    <div id="errorCashout" class="error-box" hidden>rong info</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

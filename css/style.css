@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.mobile-container {
+    width: 100%;
+    max-width: 420px;
+    background-color: #F4F5F7;
+    min-height: 100vh;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Red Error Box Below Button */
+.error-box {
+    background-color: #ef4444;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 12px;
+    text-align: center;
+}
+
+/* Login Page */
+.login-wrapper {
+    margin-top: 60px;
+}
+
+.logo-circle {
+    width: 65px;
+    height: 65px;
+    background-color: #dbeafe;
+    color: #0874F2;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px auto;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background-color: #F4F5F7;
+    font-size: 14px;
+    outline: none;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #0874F2;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.primary-btn:hover {
+    background-color: #065ec4;
+}
+
+/* Header & Dashboard */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 16px 20px;
+    margin: -20px -20px 0 -20px;
+    border-bottom: 1px solid #eee;
+}
+
+.balance-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-small {
+    font-size: 24px;
+    color: #0874F2;
+    font-weight: bold;
+}
+
+.balance-box h2 {
+    font-size: 20px;
+    color: #111;
+}
+
+.balance-box p {
+    font-size: 12px;
+    color: #666;
+}
+
+.logout-btn {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.welcome-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 0 -20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.welcome-section h1 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Menu Grid */
+.grid-menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.menu-item {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 16px 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.menu-item span {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.menu-item p {
+    font-size: 14px;
+    color: #444;
+    font-weight: bold;
+}
+
+.active-tab {
+    border-color: #0874F2;
+    background-color: #eff6ff;
+}
+
+.active-tab p {
+    color: #0874F2;
+}
+
+/* Form Section */
+.form-section {
+    margin-top: 22px;
+}
+
+.form-section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #222;
+}
